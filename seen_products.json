@@ -18625,7 +18625,7 @@
   },
   "https://www.iwonderwhatsnext.co.uk/food-drink/confectionery/hip-figs-in-blankets-oat-milk-chocolate-80g/": {
     "name": "H!P Chocolate \u2018Figs in Blankets\u2019 Oat Milk Chocolate Bar \u2013 41% Cocoa \u2013 80g | Limited Edition | Plant-Based Chocolate Bar",
-    "price": "\u00a30.90"
+    "price": "\u00a30.79"
   },
   "https://www.iwonderwhatsnext.co.uk/food-drink/breakfast-bars/fuel10k-chocolate-oat-bar-3-x-45g/": {
     "name": "FUEL10K Chocolate Oat Bar 3 x 45g",
@@ -36646,5 +36646,13 @@
   "https://www.iwonderwhatsnext.co.uk/food-drink/food-cupboard/quaker-oat-so-simple-original-porridge-pots-8-x-45g/": {
     "name": "Quaker Oat So Simple Original Porridge Pots 8 x 45g",
     "price": "\u00a34.99"
+  },
+  "https://www.iwonderwhatsnext.co.uk/fitness/protein-bars/mars-hi-protein-salted-caramel-protein-cookies-12-x-60g/": {
+    "name": "Mars Hi-Protein Salted Caramel Protein Cookies 12 x 60g",
+    "price": "\u00a311.99"
+  },
+  "https://www.iwonderwhatsnext.co.uk/fitness/protein-bars/snickers-white-hiprotein-low-sugar-bars-12-pack/": {
+    "name": "Snickers White HiProtein Low Sugar Bars | White Chocolate Protein Snack Bars | 12 x 57g",
+    "price": "\u00a314.99"
   }
 }
