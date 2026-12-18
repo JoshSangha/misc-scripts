@@ -1693,7 +1693,7 @@
   },
   "https://www.iwonderwhatsnext.co.uk/food-drink/confectionery/daim-mini-chocolate-bars-xxl-bag-60-pieces-460g/": {
     "name": "Daim Mini Chocolate Bars XXL Bag 60 Pieces 460g",
-    "price": "\u00a32.99"
+    "price": "\u00a34.35"
   },
   "https://www.iwonderwhatsnext.co.uk/health-beauty/personal-care/kama-sutra-ignite-tropical-mango-massage-oil-candle-170g/": {
     "name": "Kama Sutra Ignite Tropical Mango Massage Oil Candle 170g",
@@ -25041,7 +25041,7 @@
   },
   "https://www.iwonderwhatsnext.co.uk/health-beauty/vitamins-supplements/4him-her-4him-liverhealth-60-vegan-tablets/": {
     "name": "4HIM&HER 4HIM LiverHealth 60 Vegan Tablets",
-    "price": "\u00a36.99"
+    "price": "\u00a35.99"
   },
   "https://www.iwonderwhatsnext.co.uk/fitness/protein-powders-drinks/esn-designer-whey-vanilla-protein-powder-1kg/": {
     "name": "ESN Designer Whey Vanilla Protein Powder 1kg",
@@ -40338,5 +40338,9 @@
   "https://www.iwonderwhatsnext.co.uk/fitness/protein-bars/bulk-zero-calorie-syrup-sugar-free-salted-caramel-400ml-80-servings/": {
     "name": "Bulk Zero Calorie Syrup, Sugar Free, SALTED CARAMEL 400ml, 80 Servings",
     "price": "\u00a32.69"
+  },
+  "https://www.iwonderwhatsnext.co.uk/health-beauty/vitamins-supplements/magnesium-glycinate-3-in-1-90-vegan-capsules/": {
+    "name": "Magnesium Glycinate 3-in-1 \u2013 90 Vegan Capsules, 384mg Elemental Magnesium per Serving",
+    "price": "\u00a37.99"
   }
 }
