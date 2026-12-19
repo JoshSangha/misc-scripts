@@ -13561,7 +13561,7 @@
   },
   "https://www.iwonderwhatsnext.co.uk/fitness/protein-bars/myprotein-protein-brownie-chocolate-chunk-75g/": {
     "name": "Myprotein Protein Brownie Chocolate Chunk 75g",
-    "price": "\u00a31.25"
+    "price": "\u00a30.99"
   },
   "https://www.iwonderwhatsnext.co.uk/pet-supplies/small-animal/gardman-no-mess-wild-bird-seed-mix-1kg/": {
     "name": "Gardman No Mess Wild Bird Seed Mix 1kg",
@@ -40422,5 +40422,41 @@
   "https://www.iwonderwhatsnext.co.uk/food-drink/food-cupboard/pip-and-nut-smooth-peanut-butter-2x1kg/": {
     "name": "Pip & Nut Smooth Peanut Butter \u2013 2 \u00d7 1kg Tubs \u2013 Natural, Palm Oil Free \u2013 High Protein, Vegan Friendly \u2013 No Added Sugar \u2013 Great for Toast & Baking",
     "price": "\u00a37.99"
+  },
+  "https://www.iwonderwhatsnext.co.uk/food-drink/confectionery/jelly-belly-christmas-20-flavour-gift-box-250g/": {
+    "name": "Jelly Belly Christmas 20 Flavour Gift Box 250g",
+    "price": "\u00a33.99"
+  },
+  "https://www.iwonderwhatsnext.co.uk/food-drink/tea/cadbury-original-drinking-chocolate-6-x-500g/": {
+    "name": "Cadbury Original Drinking Hot Chocolate Powder 6 x 500g",
+    "price": "\u00a313.99"
+  },
+  "https://www.iwonderwhatsnext.co.uk/food-drink/confectionery/kitkat-f1-racing-cars-chocolate-figures-30-x-29g/": {
+    "name": "KitKat F1 Racing Cars Chocolate Bar Figures 30 x 29g",
+    "price": "\u00a39.99"
+  },
+  "https://www.iwonderwhatsnext.co.uk/food-drink/confectionery/reeses-strawberry-pb-j-big-cup-king-size-16-x-79g/": {
+    "name": "Reese's Peanut Butter & Strawberry Jelly Big Cup King Size 16 x 79g",
+    "price": "\u00a311.99"
+  },
+  "https://www.iwonderwhatsnext.co.uk/food-drink/food-cupboard/fuel10k-original-protein-porridge-pots-8-x-70g/": {
+    "name": "FUEL10K Original Protein Porridge Pots 8 x 70g",
+    "price": "\u00a37.49"
+  },
+  "https://www.iwonderwhatsnext.co.uk/food-drink/food-cupboard/fuel10k-super-berry-protein-granola-6-x-400g/": {
+    "name": "FUEL10K Super Berry Protein Granola 6 x 400g",
+    "price": "\u00a38.99"
+  },
+  "https://www.iwonderwhatsnext.co.uk/food-drink/food-cupboard/cadbury-crunchy-melts-oreo-creme-cookies-12-pack-312g/": {
+    "name": "Cadbury Crunchy Melts Oreo Creme Cookies 12 Pack 312g",
+    "price": "\u00a31.99"
+  },
+  "https://www.iwonderwhatsnext.co.uk/cleaning-diy-seasonal/cleaning-housewares/perfa-linen-shoe-deodoriser-balls-5-pack/": {
+    "name": "Perfa Linen Shoe Deodoriser Balls 5 Pack",
+    "price": "\u00a35.99"
+  },
+  "https://www.iwonderwhatsnext.co.uk/cleaning-diy-seasonal/cleaning-housewares/eco-origin-fresh-linen-laundry-detergent-sheets-64-loads/": {
+    "name": "Eco Origin Fresh Linen Laundry Detergent Sheets 64 Loads",
+    "price": "\u00a36.29"
   }
 }
