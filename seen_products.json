@@ -27373,7 +27373,7 @@
   },
   "https://www.iwonderwhatsnext.co.uk/food-drink/breakfast-bars/jannis-sesame-bars-15-x-70g/": {
     "name": "Jannis Sesame Bars 15 x 70g",
-    "price": "\u00a311.99"
+    "price": "\u00a312.99"
   },
   "https://www.iwonderwhatsnext.co.uk/food-drink/confectionery/nourish-organic-cacao-coconut-macaroons-4-x-140g/": {
     "name": "Nourish Organic Cacao Coconut Macaroons 4 x 140g",
@@ -29341,7 +29341,7 @@
   },
   "https://www.iwonderwhatsnext.co.uk/food-drink/food-cupboard/hellmans-cheese-flavour-sauce-250ml/": {
     "name": "Hellmanns Cheese Flavour Sauce 250ml",
-    "price": "\u00a31.59"
+    "price": "\u00a31.75"
   },
   "https://www.iwonderwhatsnext.co.uk/food-drink/coffee/pods-capsules/nescafe-dolce-gusto-cappuccino-coffee-pods-total-45-servings/": {
     "name": "NESCAFE DOLCE GUSTO Cappuccino Coffee Pods Total 45 Servings",
@@ -31461,7 +31461,7 @@
   },
   "https://www.iwonderwhatsnext.co.uk/food-drink/food-cupboard/morrisons-cooking-salt-1-5kg/": {
     "name": "Cooking Salt 1.5kg",
-    "price": "\u00a31.69"
+    "price": "\u00a31.25"
   },
   "https://www.iwonderwhatsnext.co.uk/food-drink/savoury/cheetos-puffs-sweet-spicy-flamin-hot-crisps-6x13g/": {
     "name": "Cheetos Puffs Sweet & Spicy Flamin' Hot Crisps 6x13g",
@@ -33625,7 +33625,7 @@
   },
   "https://www.iwonderwhatsnext.co.uk/food-drink/food-cupboard/morrisons-white-wine-vinegar-350ml/": {
     "name": "White Wine Vinegar 350ml",
-    "price": "\u00a30.69"
+    "price": "\u00a30.49"
   },
   "https://www.iwonderwhatsnext.co.uk/food-drink/food-cupboard/hilltop-smoky-chipotle-hot-honey-350g/": {
     "name": "Hilltop Smoky Chipotle Hot Honey 350g",
@@ -41986,5 +41986,41 @@
   "https://www.iwonderwhatsnext.co.uk/health-beauty/healthcare/naveh-pharma-itchy-ears-remedy-jet-ear-spray-50ml/": {
     "name": "Itchy Ears Remedy Jet Ear Spray 50ml",
     "price": "\u00a39.99"
+  },
+  "https://www.iwonderwhatsnext.co.uk/food-drink/food-cupboard/wholefood-earth-citric-acid-food-grade-anhydrous-500g/": {
+    "name": "Wholefood Earth Citric Acid Food Grade Anhydrous 500g",
+    "price": "\u00a32.65"
+  },
+  "https://www.iwonderwhatsnext.co.uk/food-drink/tea/good-earth-hibiscus-rose-sweet-berries-herbal-tea-15-bags-42g/": {
+    "name": "Good Earth Hibiscus, Rose & Sweet Berries Herbal Tea 15 Bags 42g",
+    "price": "\u00a31.40"
+  },
+  "https://www.iwonderwhatsnext.co.uk/food-drink/confectionery/lindt-choco-wafer-milk-chocolate-hazelnut-20-x-30g-2/": {
+    "name": "Lindt Choco Wafer Milk Chocolate & Hazelnut 20 x 30g",
+    "price": "\u00a38.99"
+  },
+  "https://www.iwonderwhatsnext.co.uk/fitness/protein-powders-drinks/myprotein-clear-whey-protein-vimto-raspberry-orange-passionfruit-250g-10-servings/": {
+    "name": "Myprotein Clear Whey Protein Vimto Raspberry, Orange & Passionfruit 250g \u2013 10 Servings",
+    "price": "\u00a34.99"
+  },
+  "https://www.iwonderwhatsnext.co.uk/food-drink/confectionery/cadbury-milk-tray-assorted-chocolates-gift-box-78g/": {
+    "name": "Cadbury Milk Tray Assorted Chocolates Gift Box 78g",
+    "price": "\u00a30.99"
+  },
+  "https://www.iwonderwhatsnext.co.uk/food-drink/food-cupboard/morrisons-panko-breadcrumbs-150g/": {
+    "name": "Morrisons Panko Breadcrumbs 150g \u2013 Japanese Style Crispy Breadcrumbs",
+    "price": "\u00a31.49"
+  },
+  "https://www.iwonderwhatsnext.co.uk/food-drink/food-cupboard/mugwort-herb-500g/": {
+    "name": "Mugwort Dried Cut Leaf 500g",
+    "price": "\u00a31.75"
+  },
+  "https://www.iwonderwhatsnext.co.uk/food-drink/food-cupboard/biona-organic-extra-virgin-olive-oil-750ml/": {
+    "name": "Biona Organic Extra Virgin Olive Oil \u2013 750ml | Cold Pressed Mediterranean Olive Oil | Rich Fruity Flavour",
+    "price": "\u00a38.99"
+  },
+  "https://www.iwonderwhatsnext.co.uk/food-drink/confectionery/wrigley-s-extra-sugar-free-chewing-gum-refreshing-peppermint-flavour-freshens-breath-with-xylitol-helps-with-oral-hygiene-for-healthy-teeth-gums-30-x-10-packs/": {
+    "name": "Wrigley\u2019s Extra Sugar-free Chewing Gum | Refreshing Peppermint Flavour | Freshens Breath | With Xylitol | Helps with Oral Hygiene for Healthy Teeth & Gums | 30 X 10-Packs",
+    "price": "\u00a314.99"
   }
 }
